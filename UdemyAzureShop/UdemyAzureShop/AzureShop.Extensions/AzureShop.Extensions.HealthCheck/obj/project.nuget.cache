@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "iDZgzMInWVY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\selim\\OneDrive\\Masaüstü\\UdemyAzureShop\\UdemyAzureShop\\AzureShop.Extensions\\AzureShop.Extensions.HealthCheck\\AzureShop.Extensions.HealthCheck.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\selim\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\selim\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.28\\microsoft.windowsdesktop.app.ref.8.0.28.nupkg.sha512",
+    "C:\\Users\\selim\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.28\\microsoft.netcore.app.ref.8.0.28.nupkg.sha512",
+    "C:\\Users\\selim\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.28\\microsoft.aspnetcore.app.ref.8.0.28.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,13 @@
+{
+  "dependencies": {
+    "storage1": {
+      "restored": true,
+      "restoreTime": "2024-02-07T23:25:04.3271133Z"
+    },
+    "appInsights1": {
+      "restored": true,
+      "restoreTime": "2024-02-07T23:25:04.2699831Z"
+    }
+  },
+  "parameters": {}
+}
